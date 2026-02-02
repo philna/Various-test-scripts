@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AIAA Event//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART:20260218T183000
+DTEND:20260218T203000
+SUMMARY:AIAA Talk: 50 Years on Mars - A Viking Legacy
+DESCRIPTION:On July 20, 1976, NASA's Viking 1 landed on Mars, making it
+ the first U.S. spacecraft to successfully land on the Red Planet. Part of
+ the historic Viking project, the lander returned thousands of images,
+ changing everything scientists thought about Mars.\n\nAs we celebrate the
+ 50th anniversary of this amazing accomplishment, join us for stories,
+ surprises and important lessons, and learn about the unique nonprofit that
+ has been preserving this body of work, the artifacts, and creating
+ educational experiences around the entire mission since the 1970s.\n\n
+ Presented by Rachel Tillman, Founder/Director of The Viking Mars Missions
+ Education and Preservation Project.
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
